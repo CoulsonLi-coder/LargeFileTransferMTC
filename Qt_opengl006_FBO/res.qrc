@@ -1,8 +1,0 @@
-<RCC>
-    <qresource prefix="/shaders">
-        <file>fragment.fsh</file>
-        <file>vertex.vsh</file>
-        <file>FBOToScreen.vsh</file>
-        <file>FBOToScreen.fsh</file>
-    </qresource>
-</RCC>

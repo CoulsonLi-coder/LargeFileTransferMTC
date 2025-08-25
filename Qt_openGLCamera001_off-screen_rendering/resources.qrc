@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/shaders">
+        <file>fragmentShader.fsh</file>
+        <file>vertexShader.vsh</file>
+        <file>gray_fragment.glsl</file>
+        <file>invert_fragment.glsl</file>
+        <file>sepia_fragment.glsl</file>
+        <file>sharpen_fragment.glsl</file>
+        <file>blur_fragment.glsl</file>
+    </qresource>
+</RCC>
